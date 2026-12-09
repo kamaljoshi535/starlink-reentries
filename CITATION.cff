@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below, and cite GCAT (J. McDowell)."
+title: "Starlink re-entries: open data"
+authors:
+  - name: "SkyLens (YantraAI)"
+url: "https://skylens.yantraai.app/how-many-starlink-satellites-have-reentered.html"
+repository-code: "https://github.com/kamaljoshi535/starlink-reentries"
+license: CC-BY-4.0
+date-released: 2026-12-09
+references:
+  - type: data
+    title: "General Catalog of Artificial Space Objects (GCAT)"
+    authors:
+      - family-names: McDowell
+        given-names: Jonathan C.
+    url: "https://planet4589.org/space/gcat"
+    license: CC-BY-4.0

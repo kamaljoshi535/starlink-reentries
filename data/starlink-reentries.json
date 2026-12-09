@@ -1,0 +1,659 @@
+{
+ "schemaVersion": 1,
+ "id": "starlink-reentries",
+ "title": "How many Starlink satellites have re-entered?",
+ "source": {
+  "name": "GCAT: General Catalog of Artificial Space Objects",
+  "author": "Jonathan C. McDowell",
+  "url": "https://planet4589.org/space/gcat",
+  "license": "CC BY 4.0",
+  "updated": "2026-12-08",
+  "catalogs": [
+   "satcat",
+   "satcat100k",
+   "auxcat"
+  ]
+ },
+ "license": "CC BY 4.0 (derived from GCAT, CC BY 4.0). Credit: SkyLens, data from GCAT (J. McDowell, planet4589.org/space/gcat).",
+ "totals": {
+  "launched": 13100,
+  "reentered": 1925,
+  "inOrbit": 11175,
+  "approximateReentryDates": 613
+ },
+ "recent": {
+  "last30Days": 52,
+  "last90Days": 146,
+  "last365Days": 545
+ },
+ "yearToDate": {
+  "year": 2026,
+  "reentered": 521,
+  "days": 342
+ },
+ "recordYear": {
+  "year": 2025,
+  "reentered": 673
+ },
+ "byYear": [
+  {
+   "year": 2019,
+   "launched": 120,
+   "reentered": 0,
+   "partial": false
+  },
+  {
+   "year": 2020,
+   "launched": 833,
+   "reentered": 61,
+   "partial": false
+  },
+  {
+   "year": 2021,
+   "launched": 989,
+   "reentered": 90,
+   "partial": false
+  },
+  {
+   "year": 2022,
+   "launched": 1722,
+   "reentered": 140,
+   "partial": false
+  },
+  {
+   "year": 2023,
+   "launched": 1984,
+   "reentered": 89,
+   "partial": false
+  },
+  {
+   "year": 2024,
+   "launched": 1982,
+   "reentered": 351,
+   "partial": false
+  },
+  {
+   "year": 2025,
+   "launched": 3169,
+   "reentered": 673,
+   "partial": false
+  },
+  {
+   "year": 2026,
+   "launched": 2301,
+   "reentered": 521,
+   "partial": true
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2020-01",
+   "reentered": 0,
+   "partial": false
+  },
+  {
+   "month": "2020-02",
+   "reentered": 2,
+   "partial": false
+  },
+  {
+   "month": "2020-03",
+   "reentered": 0,
+   "partial": false
+  },
+  {
+   "month": "2020-04",
+   "reentered": 1,
+   "partial": false
+  },
+  {
+   "month": "2020-05",
+   "reentered": 2,
+   "partial": false
+  },
+  {
+   "month": "2020-06",
+   "reentered": 0,
+   "partial": false
+  },
+  {
+   "month": "2020-07",
+   "reentered": 1,
+   "partial": false
+  },
+  {
+   "month": "2020-08",
+   "reentered": 7,
+   "partial": false
+  },
+  {
+   "month": "2020-09",
+   "reentered": 28,
+   "partial": false
+  },
+  {
+   "month": "2020-10",
+   "reentered": 13,
+   "partial": false
+  },
+  {
+   "month": "2020-11",
+   "reentered": 4,
+   "partial": false
+  },
+  {
+   "month": "2020-12",
+   "reentered": 3,
+   "partial": false
+  },
+  {
+   "month": "2021-01",
+   "reentered": 1,
+   "partial": false
+  },
+  {
+   "month": "2021-02",
+   "reentered": 0,
+   "partial": false
+  },
+  {
+   "month": "2021-03",
+   "reentered": 4,
+   "partial": false
+  },
+  {
+   "month": "2021-04",
+   "reentered": 4,
+   "partial": false
+  },
+  {
+   "month": "2021-05",
+   "reentered": 2,
+   "partial": false
+  },
+  {
+   "month": "2021-06",
+   "reentered": 6,
+   "partial": false
+  },
+  {
+   "month": "2021-07",
+   "reentered": 9,
+   "partial": false
+  },
+  {
+   "month": "2021-08",
+   "reentered": 12,
+   "partial": false
+  },
+  {
+   "month": "2021-09",
+   "reentered": 12,
+   "partial": false
+  },
+  {
+   "month": "2021-10",
+   "reentered": 12,
+   "partial": false
+  },
+  {
+   "month": "2021-11",
+   "reentered": 10,
+   "partial": false
+  },
+  {
+   "month": "2021-12",
+   "reentered": 18,
+   "partial": false
+  },
+  {
+   "month": "2022-01",
+   "reentered": 21,
+   "partial": false
+  },
+  {
+   "month": "2022-02",
+   "reentered": 44,
+   "partial": false
+  },
+  {
+   "month": "2022-03",
+   "reentered": 7,
+   "partial": false
+  },
+  {
+   "month": "2022-04",
+   "reentered": 22,
+   "partial": false
+  },
+  {
+   "month": "2022-05",
+   "reentered": 2,
+   "partial": false
+  },
+  {
+   "month": "2022-06",
+   "reentered": 5,
+   "partial": false
+  },
+  {
+   "month": "2022-07",
+   "reentered": 6,
+   "partial": false
+  },
+  {
+   "month": "2022-08",
+   "reentered": 9,
+   "partial": false
+  },
+  {
+   "month": "2022-09",
+   "reentered": 4,
+   "partial": false
+  },
+  {
+   "month": "2022-10",
+   "reentered": 11,
+   "partial": false
+  },
+  {
+   "month": "2022-11",
+   "reentered": 7,
+   "partial": false
+  },
+  {
+   "month": "2022-12",
+   "reentered": 2,
+   "partial": false
+  },
+  {
+   "month": "2023-01",
+   "reentered": 1,
+   "partial": false
+  },
+  {
+   "month": "2023-02",
+   "reentered": 6,
+   "partial": false
+  },
+  {
+   "month": "2023-03",
+   "reentered": 5,
+   "partial": false
+  },
+  {
+   "month": "2023-04",
+   "reentered": 11,
+   "partial": false
+  },
+  {
+   "month": "2023-05",
+   "reentered": 7,
+   "partial": false
+  },
+  {
+   "month": "2023-06",
+   "reentered": 10,
+   "partial": false
+  },
+  {
+   "month": "2023-07",
+   "reentered": 8,
+   "partial": false
+  },
+  {
+   "month": "2023-08",
+   "reentered": 3,
+   "partial": false
+  },
+  {
+   "month": "2023-09",
+   "reentered": 12,
+   "partial": false
+  },
+  {
+   "month": "2023-10",
+   "reentered": 9,
+   "partial": false
+  },
+  {
+   "month": "2023-11",
+   "reentered": 7,
+   "partial": false
+  },
+  {
+   "month": "2023-12",
+   "reentered": 10,
+   "partial": false
+  },
+  {
+   "month": "2024-01",
+   "reentered": 7,
+   "partial": false
+  },
+  {
+   "month": "2024-02",
+   "reentered": 3,
+   "partial": false
+  },
+  {
+   "month": "2024-03",
+   "reentered": 9,
+   "partial": false
+  },
+  {
+   "month": "2024-04",
+   "reentered": 8,
+   "partial": false
+  },
+  {
+   "month": "2024-05",
+   "reentered": 42,
+   "partial": false
+  },
+  {
+   "month": "2024-06",
+   "reentered": 28,
+   "partial": false
+  },
+  {
+   "month": "2024-07",
+   "reentered": 54,
+   "partial": false
+  },
+  {
+   "month": "2024-08",
+   "reentered": 69,
+   "partial": false
+  },
+  {
+   "month": "2024-09",
+   "reentered": 37,
+   "partial": false
+  },
+  {
+   "month": "2024-10",
+   "reentered": 17,
+   "partial": false
+  },
+  {
+   "month": "2024-11",
+   "reentered": 18,
+   "partial": false
+  },
+  {
+   "month": "2024-12",
+   "reentered": 59,
+   "partial": false
+  },
+  {
+   "month": "2025-01",
+   "reentered": 104,
+   "partial": false
+  },
+  {
+   "month": "2025-02",
+   "reentered": 114,
+   "partial": false
+  },
+  {
+   "month": "2025-03",
+   "reentered": 72,
+   "partial": false
+  },
+  {
+   "month": "2025-04",
+   "reentered": 79,
+   "partial": false
+  },
+  {
+   "month": "2025-05",
+   "reentered": 48,
+   "partial": false
+  },
+  {
+   "month": "2025-06",
+   "reentered": 40,
+   "partial": false
+  },
+  {
+   "month": "2025-07",
+   "reentered": 31,
+   "partial": false
+  },
+  {
+   "month": "2025-08",
+   "reentered": 34,
+   "partial": false
+  },
+  {
+   "month": "2025-09",
+   "reentered": 41,
+   "partial": false
+  },
+  {
+   "month": "2025-10",
+   "reentered": 44,
+   "partial": false
+  },
+  {
+   "month": "2025-11",
+   "reentered": 31,
+   "partial": false
+  },
+  {
+   "month": "2025-12",
+   "reentered": 35,
+   "partial": false
+  },
+  {
+   "month": "2026-01",
+   "reentered": 30,
+   "partial": false
+  },
+  {
+   "month": "2026-02",
+   "reentered": 53,
+   "partial": false
+  },
+  {
+   "month": "2026-03",
+   "reentered": 49,
+   "partial": false
+  },
+  {
+   "month": "2026-04",
+   "reentered": 54,
+   "partial": false
+  },
+  {
+   "month": "2026-05",
+   "reentered": 41,
+   "partial": false
+  },
+  {
+   "month": "2026-06",
+   "reentered": 37,
+   "partial": false
+  },
+  {
+   "month": "2026-07",
+   "reentered": 54,
+   "partial": false
+  },
+  {
+   "month": "2026-08",
+   "reentered": 43,
+   "partial": false
+  },
+  {
+   "month": "2026-09",
+   "reentered": 47,
+   "partial": false
+  },
+  {
+   "month": "2026-10",
+   "reentered": 49,
+   "partial": false
+  },
+  {
+   "month": "2026-11",
+   "reentered": 58,
+   "partial": false
+  },
+  {
+   "month": "2026-12",
+   "reentered": 6,
+   "partial": true
+  }
+ ],
+ "generations": [
+  {
+   "bus": "Starlink",
+   "label": "First generation (v0.9–v1.5)",
+   "launched": 4712,
+   "reentered": 1642,
+   "inOrbit": 3070,
+   "firstLaunch": "2019-05-24"
+  },
+  {
+   "bus": "Starlink V2M",
+   "label": "V2 Mini",
+   "launched": 2767,
+   "reentered": 218,
+   "inOrbit": 2549,
+   "firstLaunch": "2023-02-27"
+  },
+  {
+   "bus": "Starlink V2MD",
+   "label": "V2 Mini direct-to-cell",
+   "launched": 674,
+   "reentered": 38,
+   "inOrbit": 636,
+   "firstLaunch": "2024-01-03"
+  },
+  {
+   "bus": "Starlink V2MO",
+   "label": "V2 Mini Optimized",
+   "launched": 4895,
+   "reentered": 27,
+   "inOrbit": 4868,
+   "firstLaunch": "2024-11-25"
+  },
+  {
+   "bus": "Starlink V3",
+   "label": "V3",
+   "launched": 52,
+   "reentered": 0,
+   "inOrbit": 52,
+   "firstLaunch": "2026-09-28"
+  }
+ ],
+ "lifetime": {
+  "reenteredAfter60Days": 1807,
+  "medianYears": 3.81,
+  "q1Years": 2.13,
+  "q3Years": 4.73,
+  "firstGenerationMedianYears": 3.98,
+  "ageBins": [
+   {
+    "lo": 0,
+    "count": 41
+   },
+   {
+    "lo": 0.5,
+    "count": 106
+   },
+   {
+    "lo": 1,
+    "count": 160
+   },
+   {
+    "lo": 1.5,
+    "count": 117
+   },
+   {
+    "lo": 2,
+    "count": 118
+   },
+   {
+    "lo": 2.5,
+    "count": 134
+   },
+   {
+    "lo": 3,
+    "count": 133
+   },
+   {
+    "lo": 3.5,
+    "count": 227
+   },
+   {
+    "lo": 4,
+    "count": 244
+   },
+   {
+    "lo": 4.5,
+    "count": 129
+   },
+   {
+    "lo": 5,
+    "count": 139
+   },
+   {
+    "lo": 5.5,
+    "count": 178
+   },
+   {
+    "lo": 6,
+    "count": 47
+   },
+   {
+    "lo": 6.5,
+    "count": 33
+   }
+  ]
+ },
+ "earlyLosses": {
+  "count": 118,
+  "rule": "re-entered less than 60 days after launch",
+  "largest": [
+   {
+    "group": "Starlink Group 4-7",
+    "month": "2022-02",
+    "count": 38
+   },
+   {
+    "group": "Starlink Group 9-3",
+    "month": "2024-07",
+    "count": 20
+   },
+   {
+    "group": "Starlink Group 4-12",
+    "month": "2022-04",
+    "count": 6
+   },
+   {
+    "group": "Starlink Group 9-1",
+    "month": "2024-07",
+    "count": 6
+   },
+   {
+    "group": "Starlink Group 4-20",
+    "month": "2022-10",
+    "count": 5
+   }
+  ]
+ },
+ "crossCheck": {
+  "departures": 176,
+  "confirmedReentered": 176,
+  "medianDaysAfterLastSeen": 13,
+  "maxDaysAfterLastSeen": 37
+ },
+ "newCatalogNumbers": {
+  "starlinks": 606,
+  "lowest": 100001,
+  "firstLaunch": "2026-07-14"
+ }
+}
