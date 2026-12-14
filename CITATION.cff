@@ -6,7 +6,8 @@ authors:
 url: "https://skylens.yantraai.app/how-many-starlink-satellites-have-reentered.html"
 repository-code: "https://github.com/kamaljoshi535/starlink-reentries"
 license: CC-BY-4.0
-date-released: 2026-12-09
+version: "data-2026-12-11"
+date-released: 2026-12-11
 references:
   - type: data
     title: "General Catalog of Artificial Space Objects (GCAT)"

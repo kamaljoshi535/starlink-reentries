@@ -7,7 +7,7 @@
   "author": "Jonathan C. McDowell",
   "url": "https://planet4589.org/space/gcat",
   "license": "CC BY 4.0",
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "catalogs": [
    "satcat",
    "satcat100k",
@@ -17,19 +17,19 @@
  "license": "CC BY 4.0 (derived from GCAT, CC BY 4.0). Credit: SkyLens, data from GCAT (J. McDowell, planet4589.org/space/gcat).",
  "totals": {
   "launched": 13100,
-  "reentered": 1925,
-  "inOrbit": 11175,
-  "approximateReentryDates": 613
+  "reentered": 1942,
+  "inOrbit": 11158,
+  "approximateReentryDates": 622
  },
  "recent": {
-  "last30Days": 52,
-  "last90Days": 146,
-  "last365Days": 545
+  "last30Days": 61,
+  "last90Days": 161,
+  "last365Days": 560
  },
  "yearToDate": {
   "year": 2026,
-  "reentered": 521,
-  "days": 342
+  "reentered": 538,
+  "days": 345
  },
  "recordYear": {
   "year": 2025,
@@ -81,7 +81,7 @@
   {
    "year": 2026,
    "launched": 2301,
-   "reentered": 521,
+   "reentered": 538,
    "partial": true
   }
  ],
@@ -503,7 +503,7 @@
   },
   {
    "month": "2026-12",
-   "reentered": 6,
+   "reentered": 23,
    "partial": true
   }
  ],
@@ -512,16 +512,16 @@
    "bus": "Starlink",
    "label": "First generation (v0.9–v1.5)",
    "launched": 4712,
-   "reentered": 1642,
-   "inOrbit": 3070,
+   "reentered": 1657,
+   "inOrbit": 3055,
    "firstLaunch": "2019-05-24"
   },
   {
    "bus": "Starlink V2M",
    "label": "V2 Mini",
    "launched": 2767,
-   "reentered": 218,
-   "inOrbit": 2549,
+   "reentered": 220,
+   "inOrbit": 2547,
    "firstLaunch": "2023-02-27"
   },
   {
@@ -550,11 +550,11 @@
   }
  ],
  "lifetime": {
-  "reenteredAfter60Days": 1807,
-  "medianYears": 3.81,
-  "q1Years": 2.13,
-  "q3Years": 4.73,
-  "firstGenerationMedianYears": 3.98,
+  "reenteredAfter60Days": 1824,
+  "medianYears": 3.82,
+  "q1Years": 2.15,
+  "q3Years": 4.78,
+  "firstGenerationMedianYears": 3.99,
   "ageBins": [
    {
     "lo": 0,
@@ -570,7 +570,7 @@
    },
    {
     "lo": 1.5,
-    "count": 117
+    "count": 118
    },
    {
     "lo": 2,
@@ -582,7 +582,7 @@
    },
    {
     "lo": 3,
-    "count": 133
+    "count": 134
    },
    {
     "lo": 3.5,
@@ -590,27 +590,27 @@
    },
    {
     "lo": 4,
-    "count": 244
+    "count": 245
    },
    {
     "lo": 4.5,
-    "count": 129
+    "count": 132
    },
    {
     "lo": 5,
-    "count": 139
+    "count": 140
    },
    {
     "lo": 5.5,
-    "count": 178
+    "count": 185
    },
    {
     "lo": 6,
-    "count": 47
+    "count": 48
    },
    {
     "lo": 6.5,
-    "count": 33
+    "count": 35
    }
   ]
  },
@@ -649,7 +649,31 @@
   "departures": 176,
   "confirmedReentered": 176,
   "medianDaysAfterLastSeen": 13,
-  "maxDaysAfterLastSeen": 37
+  "maxDaysAfterLastSeen": 37,
+  "approximateDates": 25,
+  "medianDaysExcludingApproximate": 13,
+  "byLastSeen": [
+   {
+    "lastSeen": "2026-08-03",
+    "satellites": 53,
+    "medianDays": 21
+   },
+   {
+    "lastSeen": "2026-09-08",
+    "satellites": 33,
+    "medianDays": 10
+   },
+   {
+    "lastSeen": "2026-09-29",
+    "satellites": 29,
+    "medianDays": 7
+   },
+   {
+    "lastSeen": "2026-10-16",
+    "satellites": 61,
+    "medianDays": 22
+   }
+  ]
  },
  "newCatalogNumbers": {
   "starlinks": 606,
