@@ -7,7 +7,7 @@ since 2019, with launches, generations and lifetimes. Derived from Jonathan McDo
 See the charts, FAQ and method on the **[Starlink re-entry counter](https://skylens.yantraai.app/how-many-starlink-satellites-have-reentered.html)**,
 and the four-month catalog analysis **[Where did 176 Starlink satellites go?](https://skylens.yantraai.app/orbit-changes-2026.html)**
 on [SkyLens](https://skylens.yantraai.app/). This repository is updated automatically from the
-same files as the live counter; each data date is a [release](https://github.com/kamaljoshi535/starlink-reentries/releases).
+same files as the live counter; each data date is a [release](https://github.com/skylensspace/starlink-reentries/releases).
 
 ## Headline numbers (data as of 2026-12-11)
 

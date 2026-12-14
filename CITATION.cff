@@ -4,7 +4,7 @@ title: "Starlink re-entries: open data"
 authors:
   - name: "SkyLens (YantraAI)"
 url: "https://skylens.yantraai.app/how-many-starlink-satellites-have-reentered.html"
-repository-code: "https://github.com/kamaljoshi535/starlink-reentries"
+repository-code: "https://github.com/skylensspace/starlink-reentries"
 license: CC-BY-4.0
 version: "data-2026-12-11"
 date-released: 2026-12-11
