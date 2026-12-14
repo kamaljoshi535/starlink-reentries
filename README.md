@@ -57,6 +57,23 @@ same files as the live counter; each data date is a [release](https://github.com
   | 2026-09-29 | 29 | 7 |
   | 2026-10-16 | 61 | 22 |
 
+## Reproduce
+
+Two dependency-free Node scripts (Node 18+) in [analysis/](analysis/) rebuild the study's
+record-level files byte for byte:
+
+```sh
+node analysis/reproduce_departures.mjs <snapshot-folder> departures.csv   # 286 departures, 176 Starlinks
+node analysis/confirm_reentries.mjs departures.csv <gcat-folder> confirmed.csv
+```
+
+The first needs the five CelesTrak "active" catalog snapshots (Aug 3 – Nov 22, 2026). They are
+not redistributed here; their SHA-256 fingerprints are listed in the study and in
+[orbit-changes-2026.json](https://skylens.yantraai.app/data/studies/orbit-changes-2026.json), so
+copies from any archive can be checked. The second needs GCAT's `satcat.tsv`, `satcat100k.tsv`
+and `auxcat.tsv` from [planet4589.org/space/gcat](https://planet4589.org/space/gcat/tsv/cat/);
+GCAT keeps growing, so later downloads can add re-entries.
+
 ## License and citation
 
 CC BY 4.0. Please credit:
