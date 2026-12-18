@@ -7,7 +7,7 @@
   "author": "Jonathan C. McDowell",
   "url": "https://planet4589.org/space/gcat",
   "license": "CC BY 4.0",
-  "updated": "2026-12-11",
+  "updated": "2026-12-17",
   "catalogs": [
    "satcat",
    "satcat100k",
@@ -17,23 +17,23 @@
  "license": "CC BY 4.0 (derived from GCAT, CC BY 4.0). Credit: SkyLens, data from GCAT (J. McDowell, planet4589.org/space/gcat).",
  "totals": {
   "launched": 13100,
-  "reentered": 1942,
-  "inOrbit": 11158,
-  "approximateReentryDates": 622
+  "reentered": 1952,
+  "inOrbit": 11148,
+  "approximateReentryDates": 624
  },
  "recent": {
-  "last30Days": 61,
-  "last90Days": 161,
-  "last365Days": 560
+  "last30Days": 59,
+  "last90Days": 154,
+  "last365Days": 564
  },
  "yearToDate": {
   "year": 2026,
-  "reentered": 538,
-  "days": 345
+  "reentered": 547,
+  "days": 351
  },
  "recordYear": {
   "year": 2025,
-  "reentered": 673
+  "reentered": 674
  },
  "byYear": [
   {
@@ -75,13 +75,13 @@
   {
    "year": 2025,
    "launched": 3169,
-   "reentered": 673,
+   "reentered": 674,
    "partial": false
   },
   {
    "year": 2026,
    "launched": 2301,
-   "reentered": 538,
+   "reentered": 547,
    "partial": true
   }
  ],
@@ -443,7 +443,7 @@
   },
   {
    "month": "2025-12",
-   "reentered": 35,
+   "reentered": 36,
    "partial": false
   },
   {
@@ -503,7 +503,7 @@
   },
   {
    "month": "2026-12",
-   "reentered": 23,
+   "reentered": 32,
    "partial": true
   }
  ],
@@ -512,16 +512,16 @@
    "bus": "Starlink",
    "label": "First generation (v0.9–v1.5)",
    "launched": 4712,
-   "reentered": 1657,
-   "inOrbit": 3055,
+   "reentered": 1662,
+   "inOrbit": 3050,
    "firstLaunch": "2019-05-24"
   },
   {
    "bus": "Starlink V2M",
    "label": "V2 Mini",
    "launched": 2767,
-   "reentered": 220,
-   "inOrbit": 2547,
+   "reentered": 223,
+   "inOrbit": 2544,
    "firstLaunch": "2023-02-27"
   },
   {
@@ -536,8 +536,8 @@
    "bus": "Starlink V2MO",
    "label": "V2 Mini Optimized",
    "launched": 4895,
-   "reentered": 27,
-   "inOrbit": 4868,
+   "reentered": 29,
+   "inOrbit": 4866,
    "firstLaunch": "2024-11-25"
   },
   {
@@ -550,10 +550,10 @@
   }
  ],
  "lifetime": {
-  "reenteredAfter60Days": 1824,
+  "reenteredAfter60Days": 1834,
   "medianYears": 3.82,
   "q1Years": 2.15,
-  "q3Years": 4.78,
+  "q3Years": 4.79,
   "firstGenerationMedianYears": 3.99,
   "ageBins": [
    {
@@ -566,11 +566,11 @@
    },
    {
     "lo": 1,
-    "count": 160
+    "count": 161
    },
    {
     "lo": 1.5,
-    "count": 118
+    "count": 119
    },
    {
     "lo": 2,
@@ -578,11 +578,11 @@
    },
    {
     "lo": 2.5,
-    "count": 134
+    "count": 135
    },
    {
     "lo": 3,
-    "count": 134
+    "count": 136
    },
    {
     "lo": 3.5,
@@ -602,7 +602,7 @@
    },
    {
     "lo": 5.5,
-    "count": 185
+    "count": 187
    },
    {
     "lo": 6,
@@ -610,7 +610,7 @@
    },
    {
     "lo": 6.5,
-    "count": 35
+    "count": 38
    }
   ]
  },

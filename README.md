@@ -7,17 +7,17 @@ since 2019, with launches, generations and lifetimes. Derived from Jonathan McDo
 See the charts, FAQ and method on the **[Starlink re-entry counter](https://skylens.yantraai.app/how-many-starlink-satellites-have-reentered.html)**,
 and the four-month catalog analysis **[Where did 176 Starlink satellites go?](https://skylens.yantraai.app/orbit-changes-2026.html)**
 on [SkyLens](https://skylens.yantraai.app/). This repository is updated automatically from the
-same files as the live counter; each data date is a dated [tag](https://github.com/skylensspace/starlink-reentries/tags) (for example `data-2026-12-11`).
+same files as the live counter; each data date is a dated [tag](https://github.com/skylensspace/starlink-reentries/tags) (for example `data-2026-12-17`).
 
-## Headline numbers (data as of 2026-12-11)
+## Headline numbers (data as of 2026-12-17)
 
 | | |
 |---|---|
 | Starlinks launched (since May 2019) | 13,100 |
-| Re-entered | 1,942 (15%) |
-| Still in orbit | 11,158 |
-| Re-entered in the last 90 days | 161 (about 1.8 a day) |
-| Record year | 2025 (673) |
+| Re-entered | 1,952 (15%) |
+| Still in orbit | 11,148 |
+| Re-entered in the last 90 days | 154 (about 1.7 a day) |
+| Record year | 2025 (674) |
 | Median age at re-entry* | 3.8 years |
 | Lost within 60 days of launch | 118 (largest: 38 in the Feb 2022 geomagnetic storm, 20 after the Jul 2024 upper-stage problem) |
 
@@ -41,7 +41,7 @@ same files as the live counter; each data date is a dated [tag](https://github.c
 - **Included:** every payload named Starlink. **Excluded:** Starship test dummies
   ("Starlink Simulator") and duplicate entries created by bad tracking data.
 - **Re-entered** means GCAT gives a re-entry date. It covers both deliberate deorbits
-  and natural decay, which the catalog does not separate. 622 of the 1,942 dates are
+  and natural decay, which the catalog does not separate. 624 of the 1,952 dates are
   marked approximate in GCAT (usually within about a day).
 - **Recent weeks can still rise**: re-entries are added after they are confirmed.
 - **Cross-check:** all 176 Starlinks that dropped off CelesTrak's active list between
