@@ -3,16 +3,16 @@
 // objects left CelesTrak's "active" list between the first and last catalog
 // snapshot, when each was last seen, and how high it was then.
 // Used for "Where did 176 Starlink satellites go?"
-// (https://skylens.yantraai.app/orbit-changes-2026.html). No dependencies; Node 18+.
+// (https://sky.yantraai.app/orbit-changes-2026.html). No dependencies; Node 18+.
 //
 //   node reproduce_departures.mjs <snapshot-folder> [out.csv]
 //
 // <snapshot-folder> holds the CelesTrak "active" three-line TLE files named
 // tle-<ISO time>.txt. The files themselves are not redistributed here; their
 // SHA-256 fingerprints are listed in the study (inputs table) and in
-// https://skylens.yantraai.app/data/studies/orbit-changes-2026.json, so a copy
+// https://sky.yantraai.app/data/studies/orbit-changes-2026.json, so a copy
 // from any archive can be checked byte for byte. Writes the same CSV as
-// https://skylens.yantraai.app/data/studies/orbit-departures-2026.csv
+// https://sky.yantraai.app/data/studies/orbit-departures-2026.csv
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';

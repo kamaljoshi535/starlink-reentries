@@ -4,9 +4,9 @@ How many SpaceX Starlink satellites have re-entered Earth's atmosphere, month by
 since 2019, with launches, generations and lifetimes. Derived from Jonathan McDowell's
 [GCAT](https://planet4589.org/space/gcat) catalog (CC BY 4.0).
 
-See the charts, FAQ and method on the **[Starlink re-entry counter](https://skylens.yantraai.app/how-many-starlink-satellites-have-reentered.html)**,
-and the four-month catalog analysis **[Where did 176 Starlink satellites go?](https://skylens.yantraai.app/orbit-changes-2026.html)**
-on [SkyLens](https://skylens.yantraai.app/). This repository is updated automatically from the
+See the charts, FAQ and method on the **[Starlink re-entry counter](https://sky.yantraai.app/how-many-starlink-satellites-have-reentered.html)**,
+and the four-month catalog analysis **[Where did 176 Starlink satellites go?](https://sky.yantraai.app/orbit-changes-2026.html)**
+on [SkyLens](https://sky.yantraai.app/). This repository is updated automatically from the
 same files as the live counter; each data date is a dated [tag](https://github.com/skylensspace/starlink-reentries/tags) (for example `data-2026-12-17`).
 
 ## Headline numbers (data as of 2026-12-17)
@@ -69,7 +69,7 @@ node analysis/confirm_reentries.mjs departures.csv <gcat-folder> confirmed.csv
 
 The first needs the five CelesTrak "active" catalog snapshots (Aug 3 – Nov 22, 2026). They are
 not redistributed here; their SHA-256 fingerprints are listed in the study and in
-[orbit-changes-2026.json](https://skylens.yantraai.app/data/studies/orbit-changes-2026.json), so
+[orbit-changes-2026.json](https://sky.yantraai.app/data/studies/orbit-changes-2026.json), so
 copies from any archive can be checked. The second needs GCAT's `satcat.tsv`, `satcat100k.tsv`
 and `auxcat.tsv` from [planet4589.org/space/gcat](https://planet4589.org/space/gcat/tsv/cat/);
 GCAT keeps growing, so later downloads can add re-entries.
@@ -77,7 +77,7 @@ GCAT keeps growing, so later downloads can add re-entries.
 ## License and citation
 
 CC BY 4.0. Please credit:
-> SkyLens (https://skylens.yantraai.app), data from GCAT (J. McDowell, planet4589.org/space/gcat)
+> SkyLens (https://sky.yantraai.app), data from GCAT (J. McDowell, planet4589.org/space/gcat)
 
 GCAT is © Jonathan McDowell, CC BY 4.0. Please also cite GCAT if you use the underlying
 catalog: McDowell, Jonathan C., 2020. *General Catalog of Artificial Space Objects*,

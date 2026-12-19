@@ -3,7 +3,7 @@ message: "If you use this data, please cite it as below, and cite GCAT (J. McDow
 title: "Starlink re-entries: open data"
 authors:
   - name: "SkyLens (YantraAI)"
-url: "https://skylens.yantraai.app/how-many-starlink-satellites-have-reentered.html"
+url: "https://sky.yantraai.app/how-many-starlink-satellites-have-reentered.html"
 repository-code: "https://github.com/skylensspace/starlink-reentries"
 license: CC-BY-4.0
 version: "data-2026-12-17"
